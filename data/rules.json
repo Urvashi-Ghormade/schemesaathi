@@ -1,0 +1,7 @@
+{
+  "PM-KISAN": [{"occupation": "kisan", "has_land": true}],
+  "Ayushman Bharat PM-JAY": [{"min_age": 70}, {"is_poor": true}],
+  "PM Ujjwala Yojana": [{"gender": "female", "min_age": 18, "is_poor": true, "has_lpg": false}],
+  "Sukanya Samriddhi Yojana": [{"gender": "female", "max_age": 9}],
+  "Atal Pension Yojana": [{"min_age": 18, "max_age": 40, "has_bank": true, "taxpayer": false}]
+}
