@@ -1,0 +1,37 @@
+[
+  {
+    "name": "PM-KISAN",
+    "eligibility": "Zameen wale kisan parivar (kuch exclusions lagu)",
+    "benefits": "Rs 6000 per year, 3 kist me",
+    "documents": ["Aadhaar", "Land record", "Bank account"],
+    "official_link": "https://pmkisan.gov.in"
+  },
+  {
+    "name": "Ayushman Bharat PM-JAY",
+    "eligibility": "Eligible gareeb/vulnerable parivar aur 70+ umar ke senior citizens",
+    "benefits": "Rs 5 lakh tak health cover per family per year",
+    "documents": ["Aadhaar", "Ration card ya family ID"],
+    "official_link": "https://beneficiary.nha.gov.in"
+  },
+  {
+    "name": "PM Ujjwala Yojana",
+    "eligibility": "Gareeb parivar ki adult mahila, ghar me pehle se LPG connection na ho",
+    "benefits": "Bina deposit ke LPG connection",
+    "documents": ["Aadhaar", "Ration card", "Bank account"],
+    "official_link": "https://www.pmuy.gov.in"
+  },
+  {
+    "name": "Sukanya Samriddhi Yojana",
+    "eligibility": "10 saal se kam umar ki beti",
+    "benefits": "Tax benefit ke saath savings account",
+    "documents": ["Birth certificate", "Guardian ka ID aur address proof"],
+    "official_link": "https://www.nsiindia.gov.in"
+  },
+  {
+    "name": "Atal Pension Yojana",
+    "eligibility": "18-40 saal, bank account ho, income taxpayer na ho",
+    "benefits": "60 saal ke baad Rs 1000-5000 monthly pension",
+    "documents": ["Aadhaar", "Bank account", "Mobile number"],
+    "official_link": "https://www.pfrda.org.in"
+  }
+]
