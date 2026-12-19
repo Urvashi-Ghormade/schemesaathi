@@ -1,37 +1,330 @@
 [
   {
     "name": "PM-KISAN",
+    "tags": "kisan farmer kheti income support samman nidhi",
     "eligibility": "Zameen wale kisan parivar (kuch exclusions lagu)",
     "benefits": "Rs 6000 per year, 3 kist me",
-    "documents": ["Aadhaar", "Land record", "Bank account"],
-    "official_link": "https://pmkisan.gov.in"
+    "documents": [
+      "Aadhaar",
+      "Land record",
+      "Bank account"
+    ],
+    "official_link": "https://pmkisan.gov.in",
+    "display": {
+      "en": {
+        "name": "PM-KISAN",
+        "eligibility": "Farmer families owning cultivable land (some exclusions apply)",
+        "benefits": "Rs 6,000 per year, paid in 3 instalments",
+        "documents": [
+          "Aadhaar",
+          "Land records",
+          "Bank account"
+        ]
+      },
+      "hi": {
+        "name": "पीएम-किसान",
+        "eligibility": "खेती योग्य ज़मीन वाले किसान परिवार (कुछ श्रेणियाँ बाहर)",
+        "benefits": "₹6,000 प्रति वर्ष, 3 किस्तों में",
+        "documents": [
+          "आधार",
+          "भूमि रिकॉर्ड",
+          "बैंक खाता"
+        ]
+      }
+    }
+  },
+  {
+    "name": "PM Fasal Bima Yojana",
+    "tags": "kisan farmer crop insurance fasal bima nuksan barish sukha",
+    "eligibility": "Notified fasal ugane wale kisan",
+    "benefits": "Fasal kharab hone par bima claim; kisan ka premium kam (kharif 2%, rabi 1.5%, commercial/horticulture 5%)",
+    "documents": [
+      "Aadhaar",
+      "Bank account",
+      "Zameen ya kheti ka proof",
+      "Bowai (sowing) certificate"
+    ],
+    "official_link": "https://pmfby.gov.in",
+    "display": {
+      "en": {
+        "name": "PM Fasal Bima Yojana",
+        "eligibility": "Farmers growing notified crops",
+        "benefits": "Insurance claim if crops are damaged; farmers pay a low premium (Kharif 2%, Rabi 1.5%, commercial/horticulture 5%)",
+        "documents": [
+          "Aadhaar",
+          "Bank account",
+          "Land or cultivation proof",
+          "Sowing certificate"
+        ]
+      },
+      "hi": {
+        "name": "प्रधानमंत्री फसल बीमा योजना",
+        "eligibility": "अधिसूचित फसल उगाने वाले किसान",
+        "benefits": "फसल खराब होने पर बीमा क्लेम; किसान का प्रीमियम कम (खरीफ 2%, रबी 1.5%, वाणिज्यिक/बागवानी 5%)",
+        "documents": [
+          "आधार",
+          "बैंक खाता",
+          "भूमि या खेती का प्रमाण",
+          "बुवाई प्रमाणपत्र"
+        ]
+      }
+    }
   },
   {
     "name": "Ayushman Bharat PM-JAY",
+    "tags": "health insurance ilaj bimari hospital medical treatment bima swasthya",
     "eligibility": "Eligible gareeb/vulnerable parivar aur 70+ umar ke senior citizens",
     "benefits": "Rs 5 lakh tak health cover per family per year",
-    "documents": ["Aadhaar", "Ration card ya family ID"],
-    "official_link": "https://beneficiary.nha.gov.in"
+    "documents": [
+      "Aadhaar",
+      "Ration card ya family ID"
+    ],
+    "official_link": "https://beneficiary.nha.gov.in",
+    "display": {
+      "en": {
+        "name": "Ayushman Bharat PM-JAY",
+        "eligibility": "Eligible poor/vulnerable families and senior citizens aged 70+",
+        "benefits": "Health cover up to Rs 5 lakh per family per year",
+        "documents": [
+          "Aadhaar",
+          "Ration card or family ID"
+        ]
+      },
+      "hi": {
+        "name": "आयुष्मान भारत पीएम-जय",
+        "eligibility": "पात्र गरीब/कमज़ोर परिवार और 70 वर्ष से ऊपर के वरिष्ठ नागरिक",
+        "benefits": "प्रति परिवार प्रति वर्ष ₹5 लाख तक का स्वास्थ्य कवर",
+        "documents": [
+          "आधार",
+          "राशन कार्ड या परिवार पहचान पत्र"
+        ]
+      }
+    }
   },
   {
     "name": "PM Ujjwala Yojana",
+    "tags": "lpg gas cylinder muft connection mahila rasoi",
     "eligibility": "Gareeb parivar ki adult mahila, ghar me pehle se LPG connection na ho",
     "benefits": "Bina deposit ke LPG connection",
-    "documents": ["Aadhaar", "Ration card", "Bank account"],
-    "official_link": "https://www.pmuy.gov.in"
+    "documents": [
+      "Aadhaar",
+      "Ration card",
+      "Bank account"
+    ],
+    "official_link": "https://www.pmuy.gov.in",
+    "display": {
+      "en": {
+        "name": "PM Ujjwala Yojana",
+        "eligibility": "Adult women from poor families with no LPG connection at home",
+        "benefits": "LPG connection without deposit",
+        "documents": [
+          "Aadhaar",
+          "Ration card",
+          "Bank account"
+        ]
+      },
+      "hi": {
+        "name": "प्रधानमंत्री उज्ज्वला योजना",
+        "eligibility": "गरीब परिवार की वयस्क महिला, घर में पहले से एलपीजी कनेक्शन न हो",
+        "benefits": "बिना जमा राशि के एलपीजी कनेक्शन",
+        "documents": [
+          "आधार",
+          "राशन कार्ड",
+          "बैंक खाता"
+        ]
+      }
+    }
   },
   {
     "name": "Sukanya Samriddhi Yojana",
+    "tags": "beti ke naam khata daughter girl child savings account bachat",
     "eligibility": "10 saal se kam umar ki beti",
     "benefits": "Tax benefit ke saath savings account",
-    "documents": ["Birth certificate", "Guardian ka ID aur address proof"],
-    "official_link": "https://www.nsiindia.gov.in"
+    "documents": [
+      "Birth certificate",
+      "Guardian ka ID aur address proof"
+    ],
+    "official_link": "https://www.nsiindia.gov.in",
+    "display": {
+      "en": {
+        "name": "Sukanya Samriddhi Yojana",
+        "eligibility": "Girl child below 10 years of age",
+        "benefits": "Savings account with tax benefits",
+        "documents": [
+          "Birth certificate",
+          "Guardian's ID and address proof"
+        ]
+      },
+      "hi": {
+        "name": "सुकन्या समृद्धि योजना",
+        "eligibility": "10 वर्ष से कम आयु की बेटी",
+        "benefits": "कर लाभ के साथ बचत खाता",
+        "documents": [
+          "जन्म प्रमाणपत्र",
+          "अभिभावक का पहचान और पते का प्रमाण"
+        ]
+      }
+    }
   },
   {
     "name": "Atal Pension Yojana",
+    "tags": "pension budhapa retirement 60 saal monthly",
     "eligibility": "18-40 saal, bank account ho, income taxpayer na ho",
     "benefits": "60 saal ke baad Rs 1000-5000 monthly pension",
-    "documents": ["Aadhaar", "Bank account", "Mobile number"],
-    "official_link": "https://www.pfrda.org.in"
+    "documents": [
+      "Aadhaar",
+      "Bank account",
+      "Mobile number"
+    ],
+    "official_link": "https://www.pfrda.org.in",
+    "display": {
+      "en": {
+        "name": "Atal Pension Yojana",
+        "eligibility": "Age 18-40, has a bank account, not an income taxpayer",
+        "benefits": "Monthly pension of Rs 1,000-5,000 after age 60",
+        "documents": [
+          "Aadhaar",
+          "Bank account",
+          "Mobile number"
+        ]
+      },
+      "hi": {
+        "name": "अटल पेंशन योजना",
+        "eligibility": "18-40 वर्ष, बैंक खाता हो, आयकरदाता न हो",
+        "benefits": "60 वर्ष के बाद ₹1,000-5,000 मासिक पेंशन",
+        "documents": [
+          "आधार",
+          "बैंक खाता",
+          "मोबाइल नंबर"
+        ]
+      }
+    }
+  },
+  {
+    "name": "PM Jan Dhan Yojana",
+    "tags": "bank account khata zero balance debit card rupay",
+    "eligibility": "10 saal ya usse zyada umar ka koi bhi Bharatiya jiska bank account nahi hai",
+    "benefits": "Zero balance bank account, RuPay debit card, accident insurance aur overdraft suvidha",
+    "documents": [
+      "Aadhaar ya koi KYC document"
+    ],
+    "official_link": "https://pmjdy.gov.in",
+    "display": {
+      "en": {
+        "name": "PM Jan Dhan Yojana",
+        "eligibility": "Any Indian aged 10 or above without a bank account",
+        "benefits": "Zero-balance bank account, RuPay debit card, accident insurance and overdraft facility",
+        "documents": [
+          "Aadhaar or any KYC document"
+        ]
+      },
+      "hi": {
+        "name": "प्रधानमंत्री जन धन योजना",
+        "eligibility": "10 वर्ष या उससे अधिक आयु का कोई भी भारतीय जिसका बैंक खाता नहीं है",
+        "benefits": "ज़ीरो बैलेंस बैंक खाता, रुपे डेबिट कार्ड, दुर्घटना बीमा और ओवरड्राफ्ट सुविधा",
+        "documents": [
+          "आधार या कोई केवाईसी दस्तावेज़"
+        ]
+      }
+    }
+  },
+  {
+    "name": "PM Suraksha Bima Yojana",
+    "tags": "accident insurance durghatna bima sasta premium",
+    "eligibility": "18-70 saal, bank account ho",
+    "benefits": "Durghatna me maut ya poori disability par Rs 2 lakh; Rs 20/saal premium (premium badal sakta hai)",
+    "documents": [
+      "Aadhaar",
+      "Bank account (auto-debit)"
+    ],
+    "official_link": "https://jansuraksha.gov.in",
+    "display": {
+      "en": {
+        "name": "PM Suraksha Bima Yojana",
+        "eligibility": "Age 18-70 with a bank account",
+        "benefits": "Rs 2 lakh on accidental death or total disability; premium Rs 20/year (premium may change)",
+        "documents": [
+          "Aadhaar",
+          "Bank account (auto-debit consent)"
+        ]
+      },
+      "hi": {
+        "name": "प्रधानमंत्री सुरक्षा बीमा योजना",
+        "eligibility": "18-70 वर्ष, बैंक खाता हो",
+        "benefits": "दुर्घटना में मृत्यु या पूर्ण विकलांगता पर ₹2 लाख; प्रीमियम ₹20/वर्ष (प्रीमियम बदल सकता है)",
+        "documents": [
+          "आधार",
+          "बैंक खाता (ऑटो-डेबिट सहमति)"
+        ]
+      }
+    }
+  },
+  {
+    "name": "PM Jeevan Jyoti Bima Yojana",
+    "tags": "life insurance jeevan bima maut cover",
+    "eligibility": "18-50 saal, bank account ho",
+    "benefits": "Kisi bhi karan se maut par Rs 2 lakh; Rs 436/saal premium (premium badal sakta hai)",
+    "documents": [
+      "Aadhaar",
+      "Bank account (auto-debit)"
+    ],
+    "official_link": "https://jansuraksha.gov.in",
+    "display": {
+      "en": {
+        "name": "PM Jeevan Jyoti Bima Yojana",
+        "eligibility": "Age 18-50 with a bank account",
+        "benefits": "Rs 2 lakh on death from any cause; premium Rs 436/year (premium may change)",
+        "documents": [
+          "Aadhaar",
+          "Bank account (auto-debit consent)"
+        ]
+      },
+      "hi": {
+        "name": "प्रधानमंत्री जीवन ज्योति बीमा योजना",
+        "eligibility": "18-50 वर्ष, बैंक खाता हो",
+        "benefits": "किसी भी कारण से मृत्यु पर ₹2 लाख; प्रीमियम ₹436/वर्ष (प्रीमियम बदल सकता है)",
+        "documents": [
+          "आधार",
+          "बैंक खाता (ऑटो-डेबिट सहमति)"
+        ]
+      }
+    }
+  },
+  {
+    "name": "PM Mudra Yojana",
+    "tags": "business loan vyapar dukaan startup udyog bina guarantee",
+    "eligibility": "Non-farm chhota ya micro business (dukaan, manufacturing, service) shuru ya badhane wale",
+    "benefits": "Bina guarantee ke business loan, Rs 20 lakh tak (Shishu/Kishore/Tarun category ke hisaab se)",
+    "documents": [
+      "Aadhaar",
+      "PAN",
+      "Business plan ya address proof",
+      "Bank statement"
+    ],
+    "official_link": "https://www.mudra.org.in",
+    "display": {
+      "en": {
+        "name": "PM Mudra Yojana",
+        "eligibility": "People starting or expanding a small non-farm business (shop, manufacturing, service)",
+        "benefits": "Collateral-free business loan up to Rs 20 lakh (Shishu/Kishore/Tarun categories)",
+        "documents": [
+          "Aadhaar",
+          "PAN",
+          "Business plan or address proof",
+          "Bank statement"
+        ]
+      },
+      "hi": {
+        "name": "प्रधानमंत्री मुद्रा योजना",
+        "eligibility": "छोटा गैर-कृषि व्यवसाय (दुकान, निर्माण, सेवा) शुरू या बढ़ाने वाले लोग",
+        "benefits": "बिना गारंटी के व्यापार ऋण, ₹20 लाख तक (शिशु/किशोर/तरुण श्रेणी)",
+        "documents": [
+          "आधार",
+          "पैन",
+          "व्यवसाय योजना या पते का प्रमाण",
+          "बैंक स्टेटमेंट"
+        ]
+      }
+    }
   }
 ]

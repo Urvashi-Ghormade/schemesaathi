@@ -1,7 +1,12 @@
 {
   "PM-KISAN": [{"occupation": "kisan", "has_land": true}],
+  "PM Fasal Bima Yojana": [{"occupation": "kisan"}],
   "Ayushman Bharat PM-JAY": [{"min_age": 70}, {"is_poor": true}],
   "PM Ujjwala Yojana": [{"gender": "female", "min_age": 18, "is_poor": true, "has_lpg": false}],
   "Sukanya Samriddhi Yojana": [{"gender": "female", "max_age": 9}],
-  "Atal Pension Yojana": [{"min_age": 18, "max_age": 40, "has_bank": true, "taxpayer": false}]
+  "Atal Pension Yojana": [{"min_age": 18, "max_age": 40, "has_bank": true, "taxpayer": false}],
+  "PM Jan Dhan Yojana": [{"min_age": 10, "has_bank": false}],
+  "PM Suraksha Bima Yojana": [{"min_age": 18, "max_age": 70, "has_bank": true}],
+  "PM Jeevan Jyoti Bima Yojana": [{"min_age": 18, "max_age": 50, "has_bank": true}],
+  "PM Mudra Yojana": [{"has_business": true}]
 }
